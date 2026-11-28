@@ -31,3 +31,6 @@ extract-aperturas-es.ps1
 
 oportunidades-data.json
 extract-oportunidades.ps1
+
+square-alcampo-real.json
+extract-square-alcampo.ps1
